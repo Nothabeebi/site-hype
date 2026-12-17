@@ -750,3 +750,102 @@ code {
     gap: 16px;
   }
 }
+/* Friends / Crew Page */
+.crew-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.crew-card {
+  display: flex;
+  flex-direction: column;
+  padding: 30px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition: var(--transition);
+}
+
+.crew-card:hover {
+  border-color: var(--border-hover);
+  background: rgba(255, 255, 255, 0.045);
+  transform: translateY(-4px);
+}
+
+.crew-archetype {
+  font-family: var(--font-display);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--accent-bright);
+  background: var(--accent-glow);
+  padding: 4px 10px;
+  border-radius: 999px;
+  width: fit-content;
+  margin-bottom: 16px;
+}
+
+.crew-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.38rem;
+  letter-spacing: -0.02em;
+  margin-bottom: 4px;
+}
+
+.crew-role {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  margin-bottom: 18px;
+}
+
+.crew-card p.crew-bio {
+  color: #d1d5db;
+  font-size: 0.96rem;
+  line-height: 1.7;
+  margin-bottom: 20px;
+  flex-grow: 1;
+}
+
+.crew-traits {
+  list-style: none;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 0.86rem;
+  color: var(--text-muted);
+}
+
+.crew-traits strong {
+  color: var(--text);
+  font-weight: 500;
+}
+
+.rivalry-box {
+  margin-top: 28px;
+  padding: 28px 32px;
+  background: rgba(167, 139, 250, 0.05);
+  border: 1px solid rgba(167, 139, 250, 0.25);
+  border-radius: var(--radius);
+}
+
+.rivalry-box h3 {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  color: var(--accent-bright);
+  margin-bottom: 8px;
+}
+
+.rivalry-box p {
+  color: #d1d5db;
+  font-size: 0.96rem;
+  line-height: 1.7;
+}
+
+@media (max-width: 960px) {
+  .crew-grid {
+    grid-template-columns: 1fr;
+  }
+}
