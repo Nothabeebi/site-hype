@@ -849,3 +849,24 @@ code {
     grid-template-columns: 1fr;
   }
 }
+/* Crew Avatars */
+.crew-avatar-wrapper {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  border-radius: calc(var(--radius) - 4px);
+  overflow: hidden;
+  margin-bottom: 22px;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid var(--border);
+}
+
+.crew-avatar {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition);
+}
+
+.crew-card:hover .crew-avatar {
+  transform: scale(1.04);
+}
