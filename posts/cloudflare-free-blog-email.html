@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hosting a Fast Personal Blog &amp; Custom Email for Free on Cloudflare — Hypebeeb</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <header class="navbar scrolled" id="navbar">
+    <div class="container nav-inner">
+      <a href="../index.html" class="logo">hype<span>beeb</span>.</a>
+      <nav class="nav-links" id="navLinks">
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#writing">Writing</a>
+        <a href="../index.html#projects">Work</a>
+        <a href="../index.html#contact" class="nav-cta">Say Hello</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <article>
+      <section class="article-hero">
+        <div class="container">
+          <a href="../index.html#writing" class="back-link">&larr; Back to all writing</a>
+          <span class="blog-tag">Infrastructure</span>
+          <h1 class="article-title">Hosting a Fast Personal Blog &amp; Custom Email for Free on Cloudflare</h1>
+          <div class="article-meta">
+            <span>Dec 2026</span>
+            <span>&bull;</span>
+            <span>Habeeb Abdullah</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="container">
+        <div class="article-content">
+          <p>
+            Running a personal blog with a custom domain email does not require paying for a VPS or monthly mailbox subscriptions. By pairing Cloudflare Email Routing with Cloudflare Pages and GitHub, you can host everything for free with automatic HTTPS.
+          </p>
+
+          <h2>1. Custom Domain Email Routing</h2>
+          <p>
+            Cloudflare Email Routing forwards incoming mail from your custom address directly to your existing inbox, while Gmail's SMTP "Send mail as" feature lets you reply using your domain.
+          </p>
+
+          <h2>2. Static Site Hosting via GitHub</h2>
+          <p>
+            Connecting your GitHub repository directly to Cloudflare Pages means every time you commit a new HTML post, the live site updates automatically within seconds.
+          </p>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Hypebeeb. Built with clean HTML, CSS &amp; JS.</p>
+      <p class="footer-note">Hosted on Cloudflare Pages &bull; <code>hypebeeb.info</code></p>
+    </div>
+  </footer>
+
+  <script src="../js/script.js"></script>
+</body>
+</html>
